@@ -25,7 +25,7 @@ import newsAutumnSolar from "@/assets/news-autumn-solar.jpg.asset.json";
 import newsMarketingSuiteStatement from "@/assets/news-marketing-suite-statement.jpeg.asset.json";
 import newsMoreThanWelfareHire from "@/assets/news-more-than-welfare-hire.jpg.asset.json";
 import newsSolarDryWinter from "@/assets/news-solar-dry-winter.webp.asset.json";
-import newsChristmasShutdown from "@/assets/news-christmas-shutdown-2026.png.asset.json";
+import newsChristmasShutdown from "@/assets/snowy-countryside-pickup-trailer.png.asset.json";
 
 
 
