@@ -205,4 +205,22 @@ export const depots: Depot[] = [
     lat: 51.729,
     lng: -3.464,
   },
+  {
+    code: "5423",
+    name: "Horncastle (Lincolnshire)",
+    address:
+      "M&L Plant, 1 Stocksborough Farm, Mere Balk Lane, Baumber, Nr Horncastle, LN9 5PE",
+    postcode: "LN9 5PE",
+    lat: 53.234174,
+    lng: -0.171161,
+  },
+  {
+    code: "5424",
+    name: "Wigan",
+    address:
+      "Welfare Unit Hire Limited, Unit 6A, Cricket Street Business Park, Cricket Street, Wigan, WN6 7TP",
+    postcode: "WN6 7TP",
+    lat: 53.546852,
+    lng: -2.644172,
+  },
 ];

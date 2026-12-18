@@ -39,6 +39,8 @@ const publicLocation: Record<string, string> = {
   "5420": "Southend-on-Sea / Benfleet (SS7)",
   "5421": "Banbury, Oxfordshire (OX17)",
   "5422": "Aberdare, Cardiff (CF44)",
+  "5423": "Horncastle, Lincolnshire (LN9)",
+  "5424": "Wigan, Greater Manchester (WN6)",
 };
 
 /** Safe display value for any depot record. Falls back to the depot name only. */

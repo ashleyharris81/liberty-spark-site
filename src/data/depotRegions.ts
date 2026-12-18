@@ -38,6 +38,8 @@ const regionByCode: Record<string, Region> = {
   "5414b": "South East", // Reading (Wokingham)
   "5420": "South East", // Southend-on-Sea (Benfleet)
   "5422": "Wales", // Cardiff (Aberdare)
+  "5423": "Midlands", // Horncastle (Lincolnshire)
+  "5424": "North West", // Wigan
 };
 
 export const depotsByRegion: { region: Region; depots: Depot[] }[] = REGION_ORDER.map(
